@@ -32,4 +32,4 @@ Nember is a GPU-mineable proof-of-work coin built for the graphics cards people 
 
 ## Security
 
-Please report security problems privately: open a repository's **Security** tab and choose **Report a vulnerability**. Contacts are also in [security.txt](https://nember.org/.well-known/security.txt). Every release carries `SHA256SUMS` and a GPG signature.
+Please report security problems privately: open a repository's **Security** tab and choose **Report a vulnerability**. Contacts are also in [security.txt](https://nember.org/.well-known/security.txt). Every release has SHA256 checksums. The checksum lists of Nember Core (since 4.8.6), the miners (since nember-miner 1.2.8) and the Android wallet are signed with the [Nember release key](https://nember.org/docs/security/#check-the-signature).
