@@ -20,6 +20,7 @@ Nember is a GPU-mineable proof-of-work coin built for the graphics cards people 
 | [nember-miner](https://github.com/nember-coin/nember-miner) | EmberPow GPU miner (CUDA and OpenCL) |
 | [nember-wallet](https://github.com/nember-coin/nember-wallet) | Web wallet at [wallet.nember.org](https://wallet.nember.org): keys stay on your device |
 | [nember-wallet-android](https://github.com/nember-coin/nember-wallet-android) | Light wallet for Android |
+| [nemb-checkout](https://github.com/nember-coin/nemb-checkout) | Accept NEMB in your own shop: a self-hosted checkout and a WooCommerce plugin |
 | [electrumx](https://github.com/nember-coin/electrumx) | ElectrumX server with the Nember coin |
 | [emberpow-py](https://github.com/nember-coin/emberpow-py) | EmberPow light hash for Python (pools and tools) |
 
@@ -32,4 +33,4 @@ Nember is a GPU-mineable proof-of-work coin built for the graphics cards people 
 
 ## Security
 
-Please report security problems privately: open a repository's **Security** tab and choose **Report a vulnerability**. Contacts are also in [security.txt](https://nember.org/.well-known/security.txt). Every release has SHA256 checksums. The checksum lists of Nember Core (since 4.8.6), the miners (since nember-miner 1.2.8) and the Android wallet are signed with the [Nember release key](https://nember.org/docs/security/#check-the-signature).
+Please report security problems privately: open a repository's **Security** tab and choose **Report a vulnerability**. Contacts are also in [security.txt](https://nember.org/.well-known/security.txt). Every release has SHA256 checksums. The checksum lists of Nember Core (since 4.8.6), the miners (since nember-miner 1.2.8), the Android wallet, the web wallet (since 0.2.0) and NEMB checkout are signed with the [Nember release key](https://nember.org/docs/security/#check-the-signature).
